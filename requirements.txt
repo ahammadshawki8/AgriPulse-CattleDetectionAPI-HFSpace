@@ -1,0 +1,6 @@
+transformers>=4.35.0
+torch>=2.0.0
+pillow>=10.0.0
+gradio==4.19.2
+huggingface_hub>=0.20.0,<0.22.0
+accelerate>=0.24.0
